@@ -5,6 +5,8 @@
  * 
  * BuilDB Program builds a database to support the 
  * Catalog application
+ * 
+ * vesion 1.0 June 2024 Jim Keith
  * *************************************************/
 
 using JimKeith.BuildDB;

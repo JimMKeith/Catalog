@@ -8,6 +8,8 @@
  * collection of files with metadata. Users can update 
  * the collection, store and fetch and delete files for
  * their personal use.
+ * 
+ * vesion 1.0 June 2024 Jim Keith
  * *************************************************/
 
 using System.ComponentModel.DataAnnotations;
