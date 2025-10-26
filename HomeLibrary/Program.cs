@@ -1,5 +1,5 @@
 /* ***************************************************
- * Catalog 
+ * Catalog https://github.com/JimMKeith/Catalog.git
  * Cloned from the LibraryApp and modified to be a 
  * system to store and catalog a user set of files
  * 
